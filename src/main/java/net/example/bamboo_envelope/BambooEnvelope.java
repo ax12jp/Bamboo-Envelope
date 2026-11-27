@@ -1,3 +1,12 @@
+/*
+ * Copyright (c) The Simulated Team / The Creators of Aeronautics
+ * Released under the MIT License
+ * https://opensource.org
+ *
+ * Modifications:
+ * Copyright (c) 2026 a111111111111
+ */
+
 package net.example.bamboo_envelope;
 
 import com.simibubi.create.foundation.data.SharedProperties;
