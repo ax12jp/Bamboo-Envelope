@@ -1,7 +1,7 @@
 {
   "parent": "aeronautics:block/envelope_encased_shaft/block",
   "textures": {
-    "0": "bamboo_envelope:block/bamboo_envelope.png",
-    "particle": "example:block/bamboo_envelope.png"
+    "0": "bamboo_envelope:block/bamboo_envelope",
+    "particle": "bamboo_envelope:block/bamboo_envelope"
   }
 }

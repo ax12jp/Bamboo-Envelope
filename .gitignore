@@ -1,9 +1,8 @@
-# Gradle
+#Gemini作成
 .gradle/
 build/
 out/
 
-# Minecraft / NeoForge 実行環境
 run/
 runs/
 logs/
@@ -11,15 +10,14 @@ crash-reports/
 *.jar
 !gradle/wrapper/gradle-wrapper.jar
 
-# IntelliJ IDEA
 .idea/
 *.iml
 *.ipr
 *.iws
 
-# OS 固有ファイル
 .DS_Store
 Thumbs.db
 desktop.ini
 
 notuse/
+/src/generated/resources/.cache/

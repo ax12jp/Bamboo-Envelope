@@ -17,7 +17,6 @@ import com.simibubi.create.foundation.data.SharedProperties;
 import com.tterrag.registrate.builders.BlockBuilder;
 import com.tterrag.registrate.providers.RegistrateRecipeProvider;
 import com.tterrag.registrate.util.nullness.NonNullUnaryOperator;
-import dev.eriksonn.aeronautics.Aeronautics;
 import dev.eriksonn.aeronautics.index.AeroSoundEvents;
 import dev.eriksonn.aeronautics.index.AeroTags;
 import dev.simulated_team.simulated.data.SimBlockStateGen;
@@ -68,7 +67,7 @@ public class EnvelopeBlock {
                     () -> SoundEvents.WOOL_FALL)))
             .properties(p -> p.mapColor(DyeColor.WHITE))
             .blockstate((c, p) -> p.simpleBlock(c.get(), p.models()
-                    .cubeAll(c.getName(), p.modLoc("block/envelope_bamboo"))))
+                    .cubeAll(c.getName(), p.modLoc("block/bamboo_envelope"))))
             .recipe((c, p) -> {
                 ShapedRecipeBuilder.shaped(RecipeCategory.MISC, c.get(), 1)
                         .pattern("BSB")
@@ -89,7 +88,7 @@ public class EnvelopeBlock {
             .build()
             .register();
 
-    public static final BlockEntry<BambooEnvelopeEncasedShaftBlock> BAMBOO_ENVELOPE_ENCASED_SHAFTS = REGISTRATE
+    public static final BlockEntry<BambooEnvelopeEncasedShaftBlock> BAMBOO_ENVELOPE_ENCASED_SHAFT = REGISTRATE
             .block("bamboo_envelope_encased_shaft", BambooEnvelopeEncasedShaftBlock::withCanvas)
             .initialProperties(SharedProperties::wooden)
             .properties(p -> p.sound(SoundType.SCAFFOLDING))
@@ -105,7 +104,7 @@ public class EnvelopeBlock {
             .blockstate((c, p) -> BlockStateGen.axisBlock(c, p, blockState -> p.models()
                     .withExistingParent("bamboo_envelope_encased_shaft",
                             p.modLoc("block/envelope_encased_shaft/block"))
-                    .texture("0", p.modLoc("block/envelope_bamboo"))))
+                    .texture("0", p.modLoc("block/bamboo_envelope"))))
             .loot((p, b) -> p.add(b, p.createSingleItemTable(BAMBOO_ENVELOPE_BLOCK.get())
                     .withPool(p.applyExplosionCondition(AllBlocks.SHAFT.get(), LootPool.lootPool()
                             .setRolls(ConstantValue.exactly(1.0F))
@@ -116,12 +115,16 @@ public class EnvelopeBlock {
             .transform(CreativeTabItemTransforms.VisibilityType.INVISIBLE.applyBlock())
             .item()
             .tag(AeroTags.ItemTags.ENVELOPE)
-            .transform(b -> b.model(SimBlockStateGen.coloredBlockItemModel("envelope_bamboo" , "envelope_encased_shaft/item")).build())
+            .transform(b -> b.model(SimBlockStateGen.coloredBlockItemModel("bamboo_envelope" , "envelope_encased_shaft/item")).build())
             .register();
 
 
     private static <B extends Block, R> NonNullUnaryOperator<BlockBuilder<B, R>> flammable(final int encouragement, final int flamability) {
         return builder -> builder.onRegisterAfter(Registries.BLOCK, block -> ((FireBlock) Blocks.FIRE)
                 .setFlammable(block, encouragement, flamability));
+    }
+
+    public static void init() {
+
     }
 }

@@ -38,7 +38,7 @@ public class BambooEnvelopeEncasedShaftBlock extends EncasedShaftBlock implement
 
 
     protected BambooEnvelopeEncasedShaftBlock(final Properties properties) {
-        super(properties, () -> EnvelopeBlock.BAMBOO_ENVELOPE_BLOCK.get());
+        super(properties, EnvelopeBlock.BAMBOO_ENVELOPE_BLOCK::get);
     }
 
     public static BambooEnvelopeEncasedShaftBlock withCanvas(final Properties properties) {
@@ -64,12 +64,12 @@ public class BambooEnvelopeEncasedShaftBlock extends EncasedShaftBlock implement
 
     @Override
     public BlockEntityType<? extends KineticBlockEntity> getBlockEntityType() {
-        return AeroBlockEntityTypes.ENVELOPE_ENCASED_SHAFT.get();
+        return BlockEntityTypes.ENVELOPE_ENCASED_SHAFT.get();
     }
 
     @Override
     public BlockEntity newBlockEntity(final BlockPos pos, final BlockState state) {
-        return AeroBlockEntityTypes.ENVELOPE_ENCASED_SHAFT.create(pos, state);
+        return BlockEntityTypes.ENVELOPE_ENCASED_SHAFT.create(pos, state);
     }
 
     @Override
