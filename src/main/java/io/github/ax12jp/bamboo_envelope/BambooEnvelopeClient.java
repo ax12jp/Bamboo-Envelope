@@ -6,10 +6,10 @@
  * Modifications:
  * Copyright (c) 2026 a111111111111
  */
-package net.example.bamboo_envelope;
+package io.github.ax12jp.bamboo_envelope;
 
 import net.createmod.ponder.foundation.PonderIndex;
-import net.example.bamboo_envelope.envelope.ponder.BambooEnvelopePonderPlugin;
+import io.github.ax12jp.bamboo_envelope.envelope.ponder.BambooEnvelopePonderPlugin;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;

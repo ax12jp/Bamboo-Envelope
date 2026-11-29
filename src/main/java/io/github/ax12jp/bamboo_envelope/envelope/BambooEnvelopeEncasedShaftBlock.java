@@ -6,13 +6,12 @@
  * Modifications:
  * Copyright (c) 2026 a111111111111
  */
-package net.example.bamboo_envelope.envelope;
+package io.github.ax12jp.bamboo_envelope.envelope;
 
 import com.simibubi.create.api.schematic.requirement.SpecialBlockItemRequirement;
 import com.simibubi.create.content.kinetics.base.KineticBlockEntity;
 import com.simibubi.create.content.kinetics.simpleRelays.encased.EncasedShaftBlock;
 import com.simibubi.create.content.schematics.requirement.ItemRequirement;
-import dev.eriksonn.aeronautics.index.AeroBlockEntityTypes;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.InteractionHand;

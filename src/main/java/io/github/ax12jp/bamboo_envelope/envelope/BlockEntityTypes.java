@@ -6,14 +6,14 @@
  * Modifications:
  * Copyright (c) 2026 a111111111111
  */
-package net.example.bamboo_envelope.envelope;
+package io.github.ax12jp.bamboo_envelope.envelope;
 
 import com.simibubi.create.content.kinetics.base.KineticBlockEntity;
 import com.simibubi.create.content.kinetics.base.ShaftRenderer;
 import com.simibubi.create.content.kinetics.base.SingleAxisRotatingVisual;
 import com.tterrag.registrate.util.entry.BlockEntityEntry;
 import dev.simulated_team.simulated.registrate.SimulatedRegistrate;
-import net.example.bamboo_envelope.BambooEnvelope;
+import io.github.ax12jp.bamboo_envelope.BambooEnvelope;
 
 public class BlockEntityTypes {
     private static final SimulatedRegistrate REGISTRATE = BambooEnvelope.getRegistrate();

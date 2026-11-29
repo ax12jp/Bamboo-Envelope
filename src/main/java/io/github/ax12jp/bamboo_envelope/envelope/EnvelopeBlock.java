@@ -7,7 +7,7 @@
  * Copyright (c) 2026 a111111111111
  */
 
-package net.example.bamboo_envelope.envelope;
+package io.github.ax12jp.bamboo_envelope.envelope;
 
 
 import com.simibubi.create.AllBlocks;
@@ -24,7 +24,7 @@ import dev.simulated_team.simulated.index.sounds.SimLazySoundType;
 import dev.simulated_team.simulated.registrate.SimulatedRegistrate;
 import com.tterrag.registrate.util.entry.BlockEntry;
 import dev.simulated_team.simulated.registrate.simulated_tab.CreativeTabItemTransforms;
-import net.example.bamboo_envelope.BambooEnvelope;
+import io.github.ax12jp.bamboo_envelope.BambooEnvelope;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.data.recipes.RecipeCategory;

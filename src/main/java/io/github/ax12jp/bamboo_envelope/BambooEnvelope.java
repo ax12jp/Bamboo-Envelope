@@ -7,18 +7,16 @@
  * Copyright (c) 2026 a111111111111
  */
 
-package net.example.bamboo_envelope;
+package io.github.ax12jp.bamboo_envelope;
 
 import com.tterrag.registrate.util.nullness.NonNullSupplier;
 import dev.eriksonn.aeronautics.Aeronautics;
 import dev.eriksonn.aeronautics.registry.AeroRegistrate;
-import dev.simulated_team.simulated.registrate.SimulatedRegistrate;
-import net.example.bamboo_envelope.envelope.BlockEntityTypes;
-import net.example.bamboo_envelope.envelope.EnvelopeBlock;
+import io.github.ax12jp.bamboo_envelope.envelope.BlockEntityTypes;
+import io.github.ax12jp.bamboo_envelope.envelope.EnvelopeBlock;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.CreativeModeTab;
-import net.minecraft.world.item.CreativeModeTabs;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.ModContainer;
 import net.neoforged.fml.common.Mod;

@@ -6,7 +6,7 @@
  * Modifications:
  * Copyright (c) 2026 a111111111111
  */
-package net.example.bamboo_envelope.envelope;
+package io.github.ax12jp.bamboo_envelope.envelope;
 
 import com.simibubi.create.api.schematic.requirement.SpecialBlockItemRequirement;
 import com.simibubi.create.content.decoration.encasing.CasingBlock;

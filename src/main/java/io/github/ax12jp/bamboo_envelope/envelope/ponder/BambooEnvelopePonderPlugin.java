@@ -6,7 +6,7 @@
  * Modifications:
  * Copyright (c) 2026 a111111111111
  */
-package net.example.bamboo_envelope.envelope.ponder;
+package io.github.ax12jp.bamboo_envelope.envelope.ponder;
 
 import dev.eriksonn.aeronautics.content.ponder.AeroPonderPlugin;
 import net.createmod.ponder.api.registration.PonderSceneRegistrationHelper;
