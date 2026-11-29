@@ -12,6 +12,8 @@ import com.simibubi.create.api.schematic.requirement.SpecialBlockItemRequirement
 import com.simibubi.create.content.kinetics.base.KineticBlockEntity;
 import com.simibubi.create.content.kinetics.simpleRelays.encased.EncasedShaftBlock;
 import com.simibubi.create.content.schematics.requirement.ItemRequirement;
+import dev.ryanhcode.sable.api.block.BlockWithSubLevelCollisionCallback;
+import dev.ryanhcode.sable.api.physics.callback.BlockSubLevelCollisionCallback;
 import net.minecraft.core.BlockPos;
 import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.InteractionHand;
@@ -33,7 +35,7 @@ import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.HitResult;
 import net.minecraft.world.phys.Vec3;
 
-public class BambooEnvelopeEncasedShaftBlock extends EncasedShaftBlock implements SpecialBlockItemRequirement {
+public class BambooEnvelopeEncasedShaftBlock extends EncasedShaftBlock implements SpecialBlockItemRequirement, BlockWithSubLevelCollisionCallback {
 
 
     protected BambooEnvelopeEncasedShaftBlock(final Properties properties) {
@@ -119,5 +121,10 @@ public class BambooEnvelopeEncasedShaftBlock extends EncasedShaftBlock implement
     public ItemRequirement getRequiredItems(BlockState state, BlockEntity be) {
         ItemStack stack = EnvelopeBlock.BAMBOO_ENVELOPE_BLOCK.asStack();
         return super.getRequiredItems(state, be).union(new ItemRequirement(ItemRequirement.ItemUseType.CONSUME, stack));
+    }
+
+    @Override
+    public BlockSubLevelCollisionCallback sable$getCallback() {
+        return EnvelopeFragileCallBack.INSTANCE;
     }
 }

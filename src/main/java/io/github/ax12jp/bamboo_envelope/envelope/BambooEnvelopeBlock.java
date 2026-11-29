@@ -11,6 +11,8 @@ package io.github.ax12jp.bamboo_envelope.envelope;
 import com.simibubi.create.api.schematic.requirement.SpecialBlockItemRequirement;
 import com.simibubi.create.content.decoration.encasing.CasingBlock;
 import com.simibubi.create.content.schematics.requirement.ItemRequirement;
+import dev.ryanhcode.sable.api.block.BlockWithSubLevelCollisionCallback;
+import dev.ryanhcode.sable.api.physics.callback.BlockSubLevelCollisionCallback;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
 import org.jetbrains.annotations.Nullable;
@@ -27,7 +29,7 @@ import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.Vec3;
 
-public class BambooEnvelopeBlock extends CasingBlock implements SpecialBlockItemRequirement {
+public class BambooEnvelopeBlock extends CasingBlock implements SpecialBlockItemRequirement, BlockWithSubLevelCollisionCallback {
     private static final BlockPos[] DIRECTION_OFFSETS = new BlockPos[]{new BlockPos(1, 0, 0), new BlockPos(-1, 0, 0), new BlockPos(0, 1, 0), new BlockPos(0, -1, 0), new BlockPos(0, 0, 1), new BlockPos(0, 0, -1), new BlockPos(1, 1, 0), new BlockPos(-1, -1, 0), new BlockPos(1, -1, 0), new BlockPos(-1, 1, 0), new BlockPos(1, 0, 1), new BlockPos(-1, 0, -1), new BlockPos(1, 0, -1), new BlockPos(-1, 0, 1), new BlockPos(0, 1, 1), new BlockPos(0, -1, -1), new BlockPos(0, -1, 1), new BlockPos(0, 1, -1)};
 
     public BambooEnvelopeBlock(final Properties properties) {
@@ -82,5 +84,10 @@ public class BambooEnvelopeBlock extends CasingBlock implements SpecialBlockItem
     public ItemRequirement getRequiredItems(BlockState state, @Nullable BlockEntity blockEntity) {
         ItemStack stack = EnvelopeBlock.BAMBOO_ENVELOPE_BLOCK.asStack();
         return new ItemRequirement(ItemRequirement.ItemUseType.CONSUME, stack);
+    }
+
+    @Override
+    public BlockSubLevelCollisionCallback sable$getCallback() {
+        return EnvelopeFragileCallBack.INSTANCE;
     }
 }
