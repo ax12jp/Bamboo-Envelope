@@ -19,12 +19,6 @@ import java.util.List;
 public class EnvelopePonder {
 
     public static void register(final PonderSceneRegistrationHelper<ResourceLocation> registry) {
-        //final PonderSceneRegistrationHelper<ItemProviderEntry<?, ?>> helper = registry.withKeyFunction(DeferredHolder::getId);
-
-//        helper.forComponents(EnvelopeBlock.BAMBOO_ENVELOPE_BLOCK, EnvelopeBlock.BAMBOO_ENVELOPE_ENCASED_SHAFT)
-//                .addStoryBoard(ResourceLocation.fromNamespaceAndPath("aeronautics", "hot_air/envelope"), HotAirScenes::envelope)
-//                ;
-
         List<ResourceLocation> components = new ArrayList<>();
 
         components.add(ResourceLocation.fromNamespaceAndPath(BambooEnvelope.MOD_ID, "bamboo_envelope"));
